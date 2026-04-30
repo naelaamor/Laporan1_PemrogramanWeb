@@ -1,0 +1,228 @@
+:root {
+    --forest: #163020;  /* Hijau Tua */
+    --sage: #304d30;    /* Hijau Medium */
+    --cream: #f0ebce;   /* Cream Klasik */
+    --off-white: #fefcf3;
+    --accent: #aa8b56;  /* Emas/Aksen */
+    --error: #a30000;   /* Merah Error */
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--off-white);
+    color: var(--forest);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+.hero {
+    background-color: var(--forest);
+    padding: 80px 20px 120px;
+    text-align: center;
+    position: relative;
+    color: var(--cream);
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.hero p {
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    color: var(--accent);
+}
+
+.wrapper {
+    max-width: 1100px;
+    margin: -60px auto 100px;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.main-card {
+    background: white;
+    padding: 60px;
+    border-radius: 8px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05);
+}
+
+.section-item {
+    margin-bottom: 50px;
+}
+
+.section-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--forest);
+    border-bottom: 2px solid var(--cream);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.section-header span {
+    color: var(--accent);
+    margin-right: 15px;
+}
+
+.multimedia-title-revised {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    margin: 60px 0 30px;
+    color: var(--forest);
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--cream);
+    display: block;
+}
+
+.multimedia-title-revised span {
+    color: var(--accent);
+    margin-right: 15px;
+}
+
+.question-box {
+    margin-bottom: 25px;
+    padding-left: 40px;
+}
+
+.question-title {
+    font-weight: 600;
+    color: var(--sage);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.answer-text {
+    font-size: 0.95rem;
+    color: #444;
+    text-align: justify;
+    background: #fbfbfb;
+    padding: 15px 20px;
+    border-left: 4px solid var(--cream);
+}
+
+.multimedia-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 80px;
+}
+
+.grid-col {
+    background: #fefcf3;
+    padding: 25px 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.grid-col:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.grid-col h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    margin: 0 0 15px 0;
+    color: var(--sage);
+    text-align: center;
+}
+
+.grid-col p, .grid-col li {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin: 0 0 10px 0;
+}
+
+.verif-card {
+    display: flex;
+    background: var(--sage);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.verif-sidebar {
+    flex: 1;
+    padding: 50px;
+    background-color: var(--forest);
+    color: var(--cream);
+}
+
+.verif-form-area {
+    flex: 1.5;
+    padding: 50px;
+    background: var(--cream);
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    color: var(--forest);
+}
+
+.input-group input {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid var(--sage);
+    background: transparent;
+    padding: 10px 0;
+    font-size: 1rem;
+    outline: none;
+}
+
+/* Styling Error */
+.input-group input.error-field {
+    border-bottom: 2px solid var(--error);
+}
+
+.error-msg {
+    color: var(--error);
+    font-size: 0.75rem;
+    font-weight: 600;
+    margin-top: 5px;
+    display: none; /* Sembunyi secara default */
+}
+
+.btn-kirim {
+    background: var(--forest);
+    color: var(--cream);
+    border: none;
+    width: 100%;
+    padding: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: 0.4s;
+    margin-top: 10px;
+}
+
+.btn-kirim:hover {
+    background: var(--sage);
+    letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+    .multimedia-grid { grid-template-columns: repeat(2, 1fr); }
+    .verif-card { flex-direction: column; }
+}

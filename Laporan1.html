@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAPORAN 1 - Nailah Amorita</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Laporan Teori</h1>
+        <p>• Pemrograman Web B •</p>
+    </header>
+
+    <div class="wrapper">
+        <div class="main-card">
+            
+            <div class="section-item">
+                <div class="section-header"><span>1.</span> Pertanyaan Seputar Tag</div>
+                <div class="question-box">
+                    <span class="question-title">a. Apa yang dimaksud dengan tag pada HTML?</span>
+                    <div class="answer-text">Tag adalah kode instruksi yang digunakan untuk memberi tahu browser bagaimana sebuah konten harus ditampilkan. Tag diapit oleh tanda kurung sudut, seperti &lt;html&gt;, &lt;p&gt;, atau &lt;h1&gt;. Fungsinya adalah sebagai penanda struktur atau format pada sebuah halaman web.</div>
+                </div>
+                <div class="question-box">
+                    <span class="question-title">b. Apa itu pembuka dan penutup tag? Apakah hal tersebut terdapat pada semua jenis tag?</span>
+                    <div class="answer-text">
+                        • Pembuka tag: Menandai awal dari sebuah elemen (contoh: &lt;p&gt;).<br>
+                        • Penutup tag: Menandai akhir dari elemen tersebut, ditandai dengan garis miring (contoh: &lt;/p&gt;).<br>
+                        • Apakah semua punya? Tidak. Ada yang disebut self-closing tags atau void elements yang tidak memerlukan penutup karena tidak membungkus konten, contohnya &lt;img&gt;, &lt;br&gt;, dan &lt;hr&gt;.
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="section-header"><span>2.</span> Pertanyaan Seputar Element</div>
+                <div class="question-box">
+                    <span class="question-title">a. Apa yang dimaksud dengan element?</span>
+                    <div class="answer-text">Element adalah satu kesatuan utuh yang terdiri dari tag pembuka, isi/konten, dan tag penutup. Jadi, element merupakan objek yang sudah terbentuk di dalam halaman web.</div>
+                </div>
+                <div class="question-box">
+                    <span class="question-title">b. Apa yang dimaksud dengan tagname, attribute, and content pada element?</span>
+                    <div class="answer-text">
+                        • Tagname: Nama label dari tag tersebut (misal: h1, div, a).<br>
+                        • Attribute: Informasi tambahan yang diletakkan di dalam tag pembuka untuk mengatur perilaku atau identitas elemen (misal: src, href, class).<br>
+                        • Content: Isi atau teks yang berada di antara tag pembuka dan penutup yang akan muncul di layar pengguna.
+                    </div>
+                </div>
+                <div class="question-box">
+                    <span class="question-title">c. Apakah elemen dapat ditumpuk? Apa yang terjadi bila demikian?</span>
+                    <div class="answer-text">Ya, elemen dapat ditumpuk (nesting). Hal ini terjadi ketika sebuah elemen berada di dalam elemen lain. Hasilnya, elemen bagian dalam akan mengikuti sifat atau batasan dari elemen pembungkusnya (elemen induk). Contohnya, teks tebal (&lt;b&gt;) di dalam sebuah paragraf (&lt;p&gt;).</div>
+                </div>
+            </div>
+
+            <div class="section-item">
+                <div class="section-header"><span>3.</span> Pertanyaan Seputar Anchor</div>
+                <div class="question-box">
+                    <span class="question-title">a. Apa yang dimaksud dengan anchor?</span>
+                    <div class="answer-text">Anchor (tag &lt;a&gt;) adalah elemen yang digunakan untuk membuat hyperlink. Fungsinya adalah menghubungkan satu halaman web ke halaman lain, atau ke bagian tertentu dalam halaman yang sama.</div>
+                </div>
+                <div class="question-box">
+                    <span class="question-title">b. Bagaimana caranya anchor dapat berfungsi?</span>
+                    <div class="answer-text">Pengguna cukup mengklik teks atau gambar yang berada di dalam tag &lt;a&gt;, dan browser akan mengarahkan pengguna ke alamat URL yang sudah ditentukan dalam atribut href.</div>
+                </div>
+            </div>
+
+            <div class="multimedia-title-revised"><span>4.</span> Pertanyaan Seputar Multimedia</div>
+            
+            <div class="multimedia-grid">
+                <div class="grid-col">
+                    <h4>A. Text</h4>
+                    <p>• <b>Tag manipulasi konten:</b> <b>&lt;b&gt;</b>, <b>&lt;i&gt;</b>, <b>&lt;u&gt;</b>.</p>
+                    <p>• <b>Tag struktur:</b> <b>&lt;h1&gt;-&lt;h6&gt;</b>, <b>&lt;p&gt;</b>, <b>&lt;ul&gt;/&lt;ol&gt;</b>.</p>
+                </div>
+                <div class="grid-col">
+                    <h4>B. Image</h4>
+                    <p>Penyebab gambar tidak muncul bisa karena kesalahan path, typo nama/format file, atau server down.</p>
+                    <p>Atribut <b>alt</b> berfungsi menampilkan teks pengganti jika gambar gagal dimuat.</p>
+                </div>
+                <div class="grid-col">
+                    <h4>C. Audio</h4>
+                    <p>Memasukkan URL langsung dari internet ke atribut <b>src</b> pada tag &lt;audio&gt;. Pastikan link mengarah langsung ke file (seperti .mp3).</p>
+                </div>
+                <div class="grid-col">
+                    <h4>D. Video</h4>
+                    <p>Autoplay gagal karena kebijakan browser. <b>Solusi:</b> Tambahkan atribut <b>muted</b> (Contoh: &lt;video autoplay muted&gt;).</p>
+                </div>
+            </div>
+
+            <div class="verif-card">
+                <div class="verif-sidebar">
+                    <h2 style="font-family: 'Playfair Display', serif;">Verifikasi</h2>
+                    <p>Harap lengkapi data praktikan untuk validasi sesi ini.</p>
+                </div>
+                <div class="verif-form-area">
+                    <form id="formFinal" novalidate>
+                        <table style="width: 100%; border-collapse: separate; border-spacing: 0 25px;">
+                            <tr>
+                                <td class="input-group">
+                                    <label style="display: block; margin-bottom: 12px;">Nama Lengkap</label>
+                                    <input type="text" id="finalNama" placeholder="Masukkan nama anda">
+                                    <div id="errNama" class="error-msg">Kolom wajib diisi dan hanya boleh karakter huruf!</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="input-group">
+                                    <label style="display: block; margin-bottom: 12px;">NIM (Nomor Induk Mahasiswa)</label>
+                                    <input type="text" id="finalNim" maxlength="9" placeholder="Masukkan NIM anda">
+                                    <div id="errNim" class="error-msg">Kolom wajib diisi, hanya angka, dan maksimal 9 digit!</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="input-group">
+                                    <label style="display: block; margin-bottom: 12px;">Tanggal Submit</label>
+                                    <input type="date" id="finalTgl">
+                                    <div id="errTgl" class="error-msg">Tanggal submit wajib diisi!</div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding-top: 15px;">
+                                    <button type="submit" class="btn-kirim">KIRIM VERIFIKASI</button>
+                                </td>
+                            </tr>
+                        </table>
+                    </form>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px; opacity: 0.5; font-size: 0.8rem;">
+                © 2026 Nailah Amorita Syaqra Rafiun • Sistem Informasi
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('formFinal');
+        
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const inputNama = document.getElementById('finalNama');
+            const inputNim = document.getElementById('finalNim');
+            const inputTgl = document.getElementById('finalTgl');
+            
+            const errNama = document.getElementById('errNama');
+            const errNim = document.getElementById('errNim');
+            const errTgl = document.getElementById('errTgl');
+
+            [inputNama, inputNim, inputTgl].forEach(el => el.classList.remove('error-field'));
+            [errNama, errNim, errTgl].forEach(el => el.style.display = 'none');
+
+            let isValid = true;
+
+            const regexHuruf = /^[a-zA-Z\s]+$/;
+            if (!inputNama.value.trim() || !regexHuruf.test(inputNama.value)) {
+                inputNama.classList.add('error-field');
+                errNama.style.display = 'block';
+                isValid = false;
+            }
+
+            const regexAngka = /^\d+$/;
+            if (!inputNim.value.trim() || !regexAngka.test(inputNim.value) || inputNim.value.length > 9) {
+                inputNim.classList.add('error-field');
+                errNim.style.display = 'block';
+                isValid = false;
+            }
+
+            if (!inputTgl.value) {
+                inputTgl.classList.add('error-field');
+                errTgl.style.display = 'block';
+                isValid = false;
+            }
+
+            if (isValid) {
+                const gifUrl = "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbmI4dXI5eWwzYmU0NHo3c2c0aG5pczB4M25kc280MmJmaGh5ZGJ1NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tOZ42Mg6pbTUPHW/giphy.gif";
+                
+                const newWindow = window.open("");
+                newWindow.document.write(`
+                    <html>
+                        <head>
+                            <title>Data Berhasil Dikirim!</title>
+                            <style>
+                                body { margin: 0; display: flex; justify-content: center; align-items: center; height: 100vh; background: #000; overflow: hidden; position: relative; font-family: 'Plus Jakarta Sans', sans-serif; }
+                                img { width: 100vw; height: 100vh; object-fit: cover; }
+                                .message { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: white; font-size: 3.5rem; font-weight: 800; text-align: center; text-shadow: 0 10px 30px rgba(0,0,0,0.8); background: rgba(0, 0, 0, 0.4); padding: 20px 40px; border-radius: 15px; width: 80%; }
+                            </style>
+                        </head>
+                        <body>
+                            <img src="${gifUrl}" alt="Celebration GIF">
+                            <div class="message">Data Telah Berhasil di Kirim</div>
+                        </body>
+                    </html>
+                `);
+            }
+        });
+    </script>
+</body>
+</html>
