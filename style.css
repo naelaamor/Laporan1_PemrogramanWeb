@@ -1,10 +1,10 @@
 :root {
-    --forest: #163020;  /* Hijau Tua */
-    --sage: #304d30;    /* Hijau Medium */
-    --cream: #f0ebce;   /* Cream Klasik */
+    --forest: #163020;   /* Hijau Tua */
+    --sage: #304d30;     /* Hijau Medium */
+    --cream: #f0ebce;    /* Cream Klasik */
     --off-white: #fefcf3;
-    --accent: #aa8b56;  /* Emas/Aksen */
-    --error: #a30000;   /* Merah Error */
+    --accent: #aa8b56;   /* Emas/Aksen */
+    --error: #a30000;    /* Merah Error */
 }
 
 body {
@@ -191,7 +191,6 @@ body {
     outline: none;
 }
 
-/* Styling Error */
 .input-group input.error-field {
     border-bottom: 2px solid var(--error);
 }
@@ -201,7 +200,7 @@ body {
     font-size: 0.75rem;
     font-weight: 600;
     margin-top: 5px;
-    display: none; /* Sembunyi secara default */
+    display: none;
 }
 
 .btn-kirim {
@@ -222,7 +221,55 @@ body {
     letter-spacing: 1px;
 }
 
+/* --- MEDIA QUERIES (OPTIMASI RESPONSIVE) --- */
+
 @media (max-width: 900px) {
     .multimedia-grid { grid-template-columns: repeat(2, 1fr); }
     .verif-card { flex-direction: column; }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 60px 15px 100px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        letter-spacing: 2px;
+        font-size: 0.8rem;
+    }
+
+    .wrapper {
+        margin-top: -50px;
+        padding: 0 10px;
+    }
+
+    .main-card {
+        padding: 30px 15px;
+    }
+
+    .question-box {
+        padding-left: 0;
+    }
+
+    .answer-text {
+        text-align: left;
+        padding: 15px;
+    }
+
+    .multimedia-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .verif-sidebar, .verif-form-area {
+        padding: 30px 20px;
+    }
+
+    .btn-kirim {
+        padding: 15px;
+        font-size: 1rem;
+    }
 }
